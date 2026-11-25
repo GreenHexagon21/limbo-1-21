@@ -1,11 +1,13 @@
 {
   "type": "minecraft:add",
-  "argument1": {
-    "type": "minecraft:y_clamped_gradient",
-    "from_y": -48,
-    "to_y": 320,
+  "left": {
+    "type": "minecraft:gradient",
+    "axis": "y",
+    "tiling": "clamp_to_edge",
+    "from_coordinate": -48,
+    "to_coordinate": 320,
     "from_value": 1.5,
     "to_value": -1.5
   },
-  "argument2": "limbo:offset"
+  "right": "limbo:offset"
 }
