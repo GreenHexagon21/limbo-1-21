@@ -1,12 +1,12 @@
 {
   "type": "minecraft:interpolated",
-  "argument": {
+  "input": {
     "type": "minecraft:mul",
-    "argument1": {
+    "left": {
       "type": "minecraft:add",
-      "argument1": {
+      "left": {
         "type": "minecraft:add",
-        "argument1": {
+        "left": {
           "type": "minecraft:spline",
           "spline": {
             "coordinate": "minecraft:overworld/ridges",
@@ -199,34 +199,38 @@
             ]
           }
         },
-        "argument2": {
+        "right": {
           "type": "minecraft:mul",
-          "argument1": {
+          "left": {
             "type": "minecraft:noise",
             "noise": "minecraft:surface",
             "xz_scale": 0.4,
             "y_scale": 1.5
           },
-          "argument2": {
+          "right": {
             "type": "minecraft:mul",
-            "argument1": {
+            "left": {
               "type": "minecraft:noise",
               "noise": "minecraft:calcite",
               "xz_scale": 0.5,
               "y_scale": 1
             },
-            "argument2": 0.5
+            "right": 0.5
           }
         }
       },
-      "argument2": {
-        "type": "minecraft:y_clamped_gradient",
-        "from_y": 0,
-        "to_y": 320,
+      "right": {
+        "type": "minecraft:gradient",
+        "axis": "y",
+        "tiling": "clamp_to_edge",
+        "from_coordinate": 0,
+        "to_coordinate": 320,
         "from_value": 0.5,
         "to_value": -1.96
       }
     },
-    "argument2": 1
-  }
+    "right": 1
+  },
+  "cell_size_xz": 4,
+  "cell_size_y": 8
 }

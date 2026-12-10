@@ -1,0 +1,69 @@
+{
+  "type": "minecraft:interpolated",
+  "input": {
+    "type": "minecraft:add",
+    "left": 0.1171875,
+    "right": {
+      "type": "minecraft:mul",
+      "left": {
+        "type": "minecraft:gradient",
+        "axis": "y",
+        "tiling": "clamp_to_edge",
+        "from_coordinate": -48,
+        "to_coordinate": -40,
+        "from_value": 0,
+        "to_value": 1
+      },
+      "right": {
+        "type": "minecraft:add",
+        "left": -0.1171875,
+        "right": {
+          "type": "minecraft:add",
+          "left": -0.078125,
+          "right": {
+            "type": "minecraft:mul",
+            "left": {
+              "type": "minecraft:gradient",
+              "axis": "y",
+              "tiling": "clamp_to_edge",
+              "from_coordinate": 240,
+              "to_coordinate": 256,
+              "from_value": 1,
+              "to_value": 0
+            },
+            "right": {
+              "type": "minecraft:add",
+              "left": 0.078125,
+              "right": {
+                "type": "minecraft:clamp",
+                "input": {
+                  "type": "minecraft:add",
+                  "left": -0.703125,
+                  "right": {
+                    "type": "minecraft:mul",
+                    "left": 4,
+                    "right": {
+                      "type": "minecraft:quarter_negative",
+                      "input": {
+                        "type": "minecraft:mul",
+                        "left": "limbo:depth",
+                        "right": {
+                          "type": "minecraft:cache",
+                          "input": "limbo:factor"
+                        }
+                      }
+                    }
+                  }
+                },
+                "min": -48,
+                "max": 64
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "cell_size_xz": 16,
+  "cell_size_y": 1
+}

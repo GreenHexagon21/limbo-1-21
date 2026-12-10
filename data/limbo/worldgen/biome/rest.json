@@ -1,9 +1,16 @@
 {
-          "attributes": {
+  "attributes": {
     "minecraft:audio/ambient_sounds": {
       "loop": {
         "sound_id": "extrasounds:ambient.limbo.loop.tower"
       }
+    },
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {}
+      },
+      "modifier": "overlay"
     }
   },
   "temperature": 0.2,
@@ -20,16 +27,6 @@
     "ambient_sound": {
       "sound_id": "extrasounds:ambient.limbo.loop.tower"
     }
-  },
-  "spawners": {
-    "creature": [],
-    "misc": [],
-    "monster": [
-    ],
-    "water_ambient": [],
-    "water_creature": []
-  },
-  "spawn_costs": {
   },
   "carvers": [
     "minecraft:cave",

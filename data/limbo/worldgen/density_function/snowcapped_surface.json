@@ -1,9 +1,9 @@
 {
-    "type": "add",
-    "argument1": 128,
-    "argument2": {
-      "type": "mul",
-      "argument1": 80, 
-      "argument2": "limbo:offset"
-    }
+  "type": "minecraft:add",
+  "left": 128,
+  "right": {
+    "type": "minecraft:mul",
+    "left": 80,
+    "right": "limbo:offset"
   }
+}
