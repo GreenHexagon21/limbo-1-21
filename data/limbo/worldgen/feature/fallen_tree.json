@@ -1,20 +1,18 @@
 {
   "type": "minecraft:fallen_tree",
-  "config": {
-    "log_decorators": [],
-    "log_length": {
-      "type": "minecraft:uniform",
-      "max_inclusive": 10,
-      "min_inclusive": 5
-    },
-    "stump_decorators": [],
-    "trunk_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "id": "minecraft:black_concrete",
-        "properties": {
-          "axis": "y"
-        }
+  "log_decorators": [],
+  "log_length": {
+    "type": "minecraft:uniform",
+    "max_inclusive": 10,
+    "min_inclusive": 5
+  },
+  "stump_decorators": [],
+  "trunk_provider": {
+    "type": "minecraft:simple",
+    "state": {
+      "id": "minecraft:black_concrete",
+      "properties": {
+        "axis": "y"
       }
     }
   }

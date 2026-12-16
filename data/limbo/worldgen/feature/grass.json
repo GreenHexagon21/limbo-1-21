@@ -1,22 +1,20 @@
 {
   "type": "minecraft:simple_block",
-  "config": {
-    "to_place": {
-      "type": "minecraft:weighted_state_provider",
-      "entries": [
-        {
-          "weight": 3,
-          "data": {
-            "id": "minecraft:dirt"
-          }
-        },
-        {
-          "weight": 1,
-          "data": {
-            "id": "minecraft:fern"
-          }
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "weight": 3,
+        "data": {
+          "id": "minecraft:dirt"
         }
-      ]
-    }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft:fern"
+        }
+      }
+    ]
   }
 }

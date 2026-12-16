@@ -1,22 +1,20 @@
 {
   "type": "minecraft:block_pile",
-  "config": {
-    "state_provider": {
-      "type": "minecraft:weighted_state_provider",
-      "entries": [
-        {
-          "weight": 2,
-          "data": {
-            "id": "minecraft:blackstone"
-          }
-        },
-        {
-          "weight": 1,
-          "data": {
-            "id": "minecraft:cobweb"
-          }
+  "state_provider": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "weight": 2,
+        "data": {
+          "id": "minecraft:blackstone"
         }
-      ]
-    }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft:cobweb"
+        }
+      }
+    ]
   }
 }
