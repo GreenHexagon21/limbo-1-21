@@ -115,7 +115,7 @@
           "modifier": [
             {
               "type": "minecraft:exploration_map",
-              "destination": "limbo:enchanter",
+              "destination": "limbo:hut_enchanter",
               "decoration": "minecraft:banner_purple",
               "zoom": 2,
               "search_radius": 40,
@@ -141,7 +141,7 @@
           "modifier": [
             {
               "type": "minecraft:exploration_map",
-              "destination": "limbo:blacksmith",
+              "destination": "limbo:hut_blacksmith",
               "decoration": "minecraft:banner_black",
               "zoom": 2,
               "search_radius": 40,
@@ -167,7 +167,7 @@
           "modifier": [
             {
               "type": "minecraft:exploration_map",
-              "destination": "limbo:herbalist",
+              "destination": "limbo:hut_herbalist",
               "decoration": "minecraft:banner_lime",
               "zoom": 2,
               "search_radius": 40,
@@ -193,7 +193,7 @@
           "modifier": [
             {
               "type": "minecraft:exploration_map",
-              "destination": "limbo:shaman",
+              "destination": "limbo:hut_shaman",
               "decoration": "minecraft:banner_green",
               "zoom": 2,
               "search_radius": 40,
@@ -219,7 +219,7 @@
           "modifier": [
             {
               "type": "minecraft:exploration_map",
-              "destination": "limbo:scavenger",
+              "destination": "limbo:hut_scavenger",
               "decoration": "minecraft:banner_gray",
               "zoom": 2,
               "search_radius": 40,
