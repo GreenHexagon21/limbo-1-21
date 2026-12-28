@@ -12,9 +12,9 @@
 			"type": "minecraft:item",
 			"weight": 1,
 			"name": "minecraft:ender_chest",
-			"functions": [
+			"modifier": [
 			  {
-				"function": "minecraft:set_count",
+				"type": "minecraft:set_count",
 				"count": {
 				  "type": "minecraft:uniform",
 				  "min": 1,
@@ -27,9 +27,9 @@
 			"type": "minecraft:item",
 			"weight": 1,
 			"name": "minecraft:sponge",
-			"functions": [
+			"modifier": [
 			  {
-				"function": "minecraft:set_count",
+				"type": "minecraft:set_count",
 				"count": {
 				  "type": "minecraft:uniform",
 				  "min": 8,
@@ -42,9 +42,9 @@
 			"type": "minecraft:item",
 			"weight": 1,
 			"name": "minecraft:sculk_catalyst",
-			"functions": [
+			"modifier": [
 			  {
-				"function": "minecraft:set_count",
+				"type": "minecraft:set_count",
 				"count": {
 				  "type": "minecraft:uniform",
 				  "min": 1,
@@ -57,9 +57,9 @@
 			"type": "minecraft:item",
 			"weight": 1,
 			"name": "minecraft:netherite_scrap",
-			"functions": [
+			"modifier": [
 			  {
-				"function": "minecraft:set_count",
+				"type": "minecraft:set_count",
 				"count": {
 				  "type": "minecraft:uniform",
 				  "min": 1,
@@ -72,9 +72,9 @@
 			"type": "minecraft:item",
 			"weight": 1,
 			"name": "minecraft:budding_amethyst",
-			"functions": [
+			"modifier": [
 			  {
-				"function": "minecraft:set_count",
+				"type": "minecraft:set_count",
 				"count": {
 				  "type": "minecraft:uniform",
 				  "min": 1,
@@ -86,9 +86,9 @@
 		  {
 			"type": "minecraft:item",
 			"name": "minecraft:blue_ice",
-			"functions": [
+			"modifier": [
 			  {
-				"function": "minecraft:set_count",
+				"type": "minecraft:set_count",
 				"count": {
 				  "type": "minecraft:uniform",
 				  "min": 16,
@@ -106,9 +106,9 @@
 			"type": "minecraft:item",
 			"weight": 2,
 			"name": "minecraft:player_head",
-			"functions": [
+			"modifier": [
 			  {
-				"function": "minecraft:set_count",
+				"type": "minecraft:set_count",
 				"count": {
 				  "type": "minecraft:uniform",
 				  "min": 4,
@@ -117,7 +117,7 @@
 				"add": false
 			  },
 			  {
-				"function": "minecraft:set_components",
+				"type": "minecraft:set_components",
 				"components": {
 					"minecraft:profile": {
 					  "name": "",
@@ -137,7 +137,7 @@
 				  }
 			  },
 			  {
-				"function": "minecraft:set_name",
+				"type": "minecraft:set_name",
 				"name": [
 				  {
 					"text": "Orb of Transmutation",

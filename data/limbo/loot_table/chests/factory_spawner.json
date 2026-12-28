@@ -12,9 +12,9 @@
           "type": "minecraft:item",
           "name": "minecraft:splash_potion",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Exporer's Potion",
@@ -23,7 +23,7 @@
               }
             },
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:potion_contents": {
                   "custom_color": 16772198,
@@ -79,9 +79,9 @@
           "type": "minecraft:item",
           "name": "minecraft:splash_potion",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Miner's Potion",
@@ -90,7 +90,7 @@
               }
             },
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:potion_contents": {
                   "custom_color": 10336712,
@@ -134,9 +134,9 @@
           "type": "minecraft:item",
           "name": "minecraft:splash_potion",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Tank's Potion",
@@ -145,7 +145,7 @@
               }
             },
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:potion_contents": {
                   "custom_color": 16215966,
@@ -213,9 +213,9 @@
           "type": "minecraft:item",
           "name": "minecraft:splash_potion",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Fighter's Potion",
@@ -224,7 +224,7 @@
               }
             },
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:potion_contents": {
                   "custom_color": 14483456,

@@ -8,9 +8,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:enchanting_table",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:copy_name",
+              "type": "minecraft:copy_name",
               "source": "block_entity"
             }
           ]
@@ -35,9 +35,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:enchanting_table",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:copy_name",
+              "type": "minecraft:copy_name",
               "source": "block_entity"
             }
           ]
@@ -62,9 +62,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:enchanting_table",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:copy_name",
+              "type": "minecraft:copy_name",
               "source": "block_entity"
             }
           ]

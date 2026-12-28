@@ -8,9 +8,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:map",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:exploration_map",
+              "type": "minecraft:exploration_map",
               "destination": "limbo:factory",
               "decoration": "banner_gray",
               "zoom": 3,
@@ -18,7 +18,7 @@
               "skip_existing_chunks": false
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "target": "item_name",
               "name": {
                 "text": "Destination",

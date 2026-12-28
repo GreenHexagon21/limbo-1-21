@@ -13,19 +13,19 @@
           "name": "minecraft:iron_axe",
           "weight": 5,
           "conditions": [],
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": false,
               "include_additional_cost_component": false
             }
@@ -34,19 +34,19 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_pickaxe",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             }
@@ -65,24 +65,24 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_horse_armor",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": false,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": false,
               "include_additional_cost_component": false
             }
@@ -92,24 +92,24 @@
           "type": "minecraft:item",
           "name": "minecraft:iron_leggings",
           "weight": 20,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": false,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": false,
               "include_additional_cost_component": true
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             }
@@ -118,24 +118,24 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_helmet",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": true
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             }
@@ -144,24 +144,24 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_chestplate",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             }
@@ -171,34 +171,34 @@
           "type": "minecraft:item",
           "name": "minecraft:iron_boots",
           "weight": 20,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "only_compatible": true,
               "include_additional_cost_component": false
             }
@@ -218,9 +218,9 @@
           "type": "minecraft:item",
           "weight": 15,
           "name": "minecraft:player_head",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:custom_name": {
                   "text": "Capacitor"
@@ -251,9 +251,9 @@
           "type": "minecraft:item",
           "weight": 15,
           "name": "minecraft:player_head",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:custom_name": {
                   "text": "Capacitor"

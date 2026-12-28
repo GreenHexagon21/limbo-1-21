@@ -17,9 +17,9 @@
             "type": "minecraft:item",
             "weight": 2,
             "name": "minecraft:bone_meal",
-            "functions": [
+            "modifier": [
               {
-                "function": "minecraft:set_count",
+                "type": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -31,9 +31,9 @@
             "type": "minecraft:item",
             "weight": 1,
             "name": "minecraft:iron_nugget",
-            "functions": [
+            "modifier": [
               {
-                "function": "minecraft:set_count",
+                "type": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2

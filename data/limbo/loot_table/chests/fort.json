@@ -13,9 +13,9 @@
           "type": "minecraft:item",
           "weight": 20,
           "name": "minecraft:flint",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 1,
@@ -29,9 +29,9 @@
           "type": "minecraft:item",
           "weight": 30,
           "name": "minecraft:skeleton_skull",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": {
@@ -53,9 +53,9 @@
           "type": "minecraft:item",
           "weight": 25,
           "name": "minecraft:tipped_arrow",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 1,
@@ -63,7 +63,7 @@
               }
             },
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:potion_contents": "minecraft:long_poison"
               }
@@ -74,9 +74,9 @@
           "type": "minecraft:item",
           "weight": 3,
           "name": "minecraft:wither_skeleton_skull",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1,
               "add": false
             }
@@ -86,9 +86,9 @@
           "type": "minecraft:item",
           "weight": 20,
           "name": "minecraft:tipped_arrow",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 1,
@@ -97,7 +97,7 @@
               "add": false
             },
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:potion_contents": "minecraft:slowness"
               }
@@ -108,9 +108,9 @@
           "type": "minecraft:item",
           "weight": 15,
           "name": "minecraft:tipped_arrow",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 1,
@@ -118,7 +118,7 @@
               }
             },
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:potion_contents": "minecraft:weakness"
               }
@@ -142,9 +142,9 @@
           "type": "minecraft:item",
           "weight": 15,
           "name": "minecraft:player_head",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 1,
@@ -152,7 +152,7 @@
               }
             },
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:custom_name": {"text":"Limbo Scrap"},
                 "minecraft:profile": {
@@ -173,9 +173,9 @@
           "type": "minecraft:item",
           "weight": 5,
           "name": "minecraft:coal",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 5,
@@ -189,9 +189,9 @@
           "type": "minecraft:item",
           "weight": 1,
           "name": "minecraft:saddle",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1,
               "add": false
             }
@@ -201,9 +201,9 @@
           "type": "minecraft:item",
           "weight": 2,
           "name": "minecraft:basalt",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 5,
